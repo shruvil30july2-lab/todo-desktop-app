@@ -1,0 +1,10 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.todo.desktop
+productName: Todo Desktop App
+win:
+  target: nsis
+  icon: icon.png
+files: []
+electronVersion: 40.4.1

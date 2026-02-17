@@ -1,0 +1,26 @@
+{
+  "name": "todo-desktop-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^40.4.1",
+    "electron-builder": "^26.7.0"
+  },
+  "build": {
+    "appId": "com.todo.desktop",
+    "productName": "Todo Desktop App",
+    "win": {
+      "target": "nsis",
+      "icon": "icon.png"
+    }
+  }
+}
