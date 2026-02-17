@@ -1,2 +1,3 @@
 node_modules
 dist/*.blockmap
+dist/win-unpacked
